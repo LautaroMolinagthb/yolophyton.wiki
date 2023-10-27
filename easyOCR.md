@@ -24,6 +24,6 @@ detalle (int, predeterminado = 1): establezca esto en 0 para una salida simple
 párrafo (bool, predeterminado = Falso): combina el resultado en un párrafo
 min_size (int, predeterminado = 10): filtra el cuadro de texto más pequeño que el valor mínimo en píxeles
 rotación_info (lista, predeterminada = Ninguno): permite que EasyOCR escriba cada cuadro de texto y devuelva el que tenga la mejor puntuación de confianza. Los valores elegibles son 90, 180 y 270. Por ejemplo, pruebe [90, 180, 270] para todas las orientaciones de texto posibles.
-# # PARÁMETROS 2: CONTRASTE
+##PARÁMETROS 2: CONTRASTE
 
 contrast_ths (flotante, predeterminado = 0,1): el cuadro de texto con un contraste inferior a este valor se pasará al modelo 2 veces. El primero es con la imagen original y el segundo con el contraste ajustado.
