@@ -1,4 +1,4 @@
-### ### PARÁMETROS
+### PARÁMETROS
 
 lang_list (lista): lista de códigos de idioma que desea reconocer, por ejemplo ['ch_sim','en']. La lista de códigos de idiomas admitidos está aquí.
 gpu (bool, cadena, predeterminado = True) - habilitar GPU
