@@ -19,7 +19,7 @@ YOLOv3 es ampliamente utilizado en aplicaciones de visión por computadora y ha 
 - La precisión de la detección puede verse afectada en situaciones de baja iluminación o con objetos parcialmente ocultos.
 ### Pdf oficial
 [https://pjreddie.com/media/files/papers/YOLOv3.pdf](https://pjreddie.com/media/files/papers/YOLOv3.pdf)
-### Ia que usa
+### IA que usa
  Este algoritmo para Object Detector usa características aprendidas por una CNN profunda (Deep convolutional neural network)
 ## Deep convolutional neural network
 es una arquitectura de red para Deep Learning que aprende directamente a partir de datos. Son particularmente útiles para identificar patrones en imágenes con el fin de reconocer objetos, clases y categorías.
