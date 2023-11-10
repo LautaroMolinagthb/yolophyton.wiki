@@ -1,16 +1,16 @@
 ### PARÁMETROS
 
-lang_list (lista): lista de códigos de idioma que desea reconocer, por ejemplo ['ch_sim','en']. La lista de códigos de idiomas admitidos está aquí.
+### lang_list (lista): lista de códigos de idioma que desea reconocer, por ejemplo ['ch_sim','en']. La lista de códigos de idiomas admitidos está aquí.
 gpu (bool, cadena, predeterminado = True) - habilitar GPU
-model_storage_directory (cadena, predeterminado = Ninguno): ruta al directorio de datos del modelo. Si no se especifica, los modelos se leerán desde un directorio definido por la variable de entorno EASYOCR_MODULE_PATH (preferido), MODULE_PATH (si está definido) o ~/.EasyOCR/.
-download_enabled (bool, predeterminado = True): habilita la descarga si EasyOCR no puede localizar los archivos del modelo
+### model_storage_directory (cadena, predeterminado = Ninguno): ruta al directorio de datos del modelo. Si no se especifica, los modelos se leerán desde un directorio definido por la variable de entorno EASYOCR_MODULE_PATH (preferido), MODULE_PATH (si está definido) o ~/.EasyOCR/.
+### download_enabled (bool, predeterminado = True): habilita la descarga si EasyOCR no puede localizar los archivos del modelo
 user_network_directory (bool, predeterminado = Ninguno): ruta a la red de reconocimiento definida por el usuario. Si no se especifica, los modelos se leerán desde MODULE_PATH + '/user_network' (~/.EasyOCR/user_network).
-recog_network (string, default = 'standard'): en lugar del modo estándar, puede elegir su propia red de reconocimiento. --- Se escribirá un tutorial sobre esto.
-detector (bool, predeterminado = True): carga el modelo de detección en la memoria
+### recog_network (string, default = 'standard'): en lugar del modo estándar, puede elegir su propia red de reconocimiento. --- Se escribirá un tutorial sobre esto.
+### detector (bool, predeterminado = True): carga el modelo de detección en la memoria
 reconocedor (bool, predeterminado = Verdadero): carga el modelo de reconocimiento en la memoria
 ### ATRIBUTO
 
-lang_char : muestra todos los caracteres disponibles en el modelo actual > MÉTODO DE LECTURA DE TEXTO Método principal para el objeto Reader. Hay 4 grupos de parámetros: General, Contraste, Detección de texto y Fusión de cuadros delimitadores.
+### lang_char : muestra todos los caracteres disponibles en el modelo actual > MÉTODO DE LECTURA DE TEXTO Método principal para el objeto Reader. Hay 4 grupos de parámetros: General, Contraste, Detección de texto y Fusión de cuadros delimitadores.
 PARÁMETROS 1: GENERALES
 
 imagen (cadena, matriz numpy, byte) - Imagen de entrada
