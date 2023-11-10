@@ -1,8 +1,12 @@
 ### Primer avance
 `import cv2
+
  import numpy
+
  cap = cv2.VideoCapture(0)
+
  classesFile = ""
+
  classesNames = []
  with open(classesFile, "rt")as f:
      classNames = f.read().rstrip("\n").split("\n")
