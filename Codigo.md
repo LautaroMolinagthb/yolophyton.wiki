@@ -15,6 +15,7 @@ con este código logre usar la cámara de mi laptop y mostrarla en pantalla.
 ### Segundo avance
 `import cv2
 import easyocr
+
 cap = cv2.VideoCapture(0)
 reader = easyocr.Reader(['en'], gpu=False)
 
