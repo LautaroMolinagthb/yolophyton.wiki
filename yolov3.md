@@ -1,5 +1,6 @@
 # Introducción:
 YOLO (Yo Only Look Once) es un enfoque de vanguardia en detección de objetos en tiempo real que se centra en la eficiencia y precisión. La tercera versión, YOLOv3, es una mejora significativa en comparación con las versiones anteriores, y ha sido ampliamente adoptada en aplicaciones de visión por computadora y en el campo de la inteligencia artificial.
+![](https://appsilon.com/static/84832518cfc9ebbd0e3d2b6d7fa2efd9/predictions.png)
 # Características Clave:
 1. **Detección en Tiempo Real: YOLOv3 es conocido por su capacidad para detectar objetos en imágenes y videos en tiempo real. Esto lo hace ideal para aplicaciones en tiempo real, como sistemas de seguridad, vehículos autónomos y más.
 2. **Detección de Múltiples Clases: Puede detectar una amplia variedad de objetos en una sola pasada, lo que lo convierte en una excelente opción para tareas de detección de múltiples clases.
@@ -24,5 +25,6 @@ YOLOv3 es ampliamente utilizado en aplicaciones de visión por computadora y ha 
 ## Deep convolutional neural network
 es una arquitectura de red para Deep Learning que aprende directamente a partir de datos. Son particularmente útiles para identificar patrones en imágenes con el fin de reconocer objetos, clases y categorías.
 YOLO utiliza únicamente capas convolucionales. Esto lo convierte en una Fully Convolutional Network (FCN).
+![](https://www.google.com/url?sa=i&url=https%3A%2F%2Fsubscription.packtpub.com%2Fbook%2Fdata%2F9781787128422%2F3%2Fch03lvl1sec24%2Fdeep-convolutional-neural-network-dcnn&psig=AOvVaw1Hi83xBQu4ZdqN-FwDdyJM&ust=1699742037280000&source=images&cd=vfe&opi=89978449&ved=0CBEQjRxqFwoTCJiB6dS-uoIDFQAAAAAdAAAAABAJ)
 ## Fully Convolutional Network 
 una Fully Convolutional Network es un tipo de red neuronal convencional que no tienen capas totalmente conectadas  y son capaces de generar mapas de activacion de la misma resolucion que la entrada.
