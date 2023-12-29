@@ -22,9 +22,12 @@ YOLOv3 es ampliamente utilizado en aplicaciones de visión por computadora y ha 
 [https://pjreddie.com/media/files/papers/YOLOv3.pdf](https://pjreddie.com/media/files/papers/YOLOv3.pdf)
 # IA que usa
  Este algoritmo para Object Detector usa características aprendidas por una CNN profunda (Deep convolutional neural network)
-## Deep convolutional neural network
+### Deep convolutional neural network
 es una arquitectura de red para Deep Learning que aprende directamente a partir de datos. Son particularmente útiles para identificar patrones en imágenes con el fin de reconocer objetos, clases y categorías.
 YOLO utiliza únicamente capas convolucionales. Esto lo convierte en una Fully Convolutional Network (FCN).
 ![](https://www.google.com/url?sa=i&url=https%3A%2F%2Fsubscription.packtpub.com%2Fbook%2Fdata%2F9781787128422%2F3%2Fch03lvl1sec24%2Fdeep-convolutional-neural-network-dcnn&psig=AOvVaw1Hi83xBQu4ZdqN-FwDdyJM&ust=1699742037280000&source=images&cd=vfe&opi=89978449&ved=0CBEQjRxqFwoTCJiB6dS-uoIDFQAAAAAdAAAAABAJ)
-## Fully Convolutional Network 
+### Fully Convolutional Network 
 una Fully Convolutional Network es un tipo de red neuronal convencional que no tienen capas totalmente conectadas  y son capaces de generar mapas de activacion de la misma resolucion que la entrada.
+# Instalacion
+Yolov3 usa tres archivos para su funcionamiento, los cuales son: 
+-yolo.cfg : Este archivo
