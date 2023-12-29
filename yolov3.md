@@ -46,3 +46,11 @@ Todas estos archivos se pueden encontrar en la pagina oficial del creador.
             color = (0, 255, 0)
             cv2.rectangle(frame, (x, y), (x + w, y + h), color, 2)
             cv2.putText(frame, label, (x, y - 5), cv2.FONT_HERSHEY_SIMPLEX, 0.5, color, 2)`
+# Comparacion con otras camaras o sistemas de vision en computadora
+No hay una cámara o sistema de visión por computadora que sea "mejor" en todos los aspectos. La elección depende de las necesidades específicas del proyecto, las capacidades requeridas, la facilidad de integración, la complejidad del desarrollo y otros factores relevantes para la aplicación prevista. Se recomienda evaluar cada opción según los requisitos y objetivos particulares de tu proyecto antes de determinar cuál es la más adecuada en general.
+YOLO es recomendado para varios desafíos y aplicaciones que requieren detección de objetos en tiempo real y análisis de imágenes, por ejemplo:<br>
+-Detección de objetos en tiempo real<br>
+-Vigilancia y seguridad<br>
+-Robótica y automatización<br>
+Detección de objetos en deportes<br>
+En mi caso elegi yolo ya que yo estoy preparadome para una competencia llamada Robosport y YOLO es eficiente al momento de detectar muchos objetos a la vez y es bastante rapida, lo unico malo es el consumo computacional de yolo.
