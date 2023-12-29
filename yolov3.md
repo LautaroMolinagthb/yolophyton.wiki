@@ -63,3 +63,4 @@ Pixy CMUcam5<br>
 rasperry pi camera<br>
 OpenMV Cam<br>
 Cámaras USB compatibles<br>
+Se puede usar cualquier camara con YOLO siempre y cuando tenga buena calidad para que sea posible la detecccion de los objetos.
