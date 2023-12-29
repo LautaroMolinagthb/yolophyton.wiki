@@ -64,5 +64,11 @@ A continuacion les paso links de repositorios donde tambien usan camaras y visio
 * OpenMV Cam<br>
 * Cámaras USB compatibles<br>
 Se puede usar cualquier camara con YOLO siempre y cuando tenga buena calidad para que sea posible la detecccion de los objetos.
+# Consumo computacional
+Para mejorar la velocidad de ejecución de YOLO con tu webcam, puedes intentar lo siguiente:
+* Reducir la resolución del video capturado por la webcam.
+* Ajustar los parámetros de configuración de YOLO para simplificar el procesamiento.
+* Verificar la capacidad de tu hardware para ejecutar el modelo YOLO de manera eficiente.
+* Optimizar el código para asegurar que esté escrito de la manera más eficiente posible.
 # Conclusion
 Para mi YOLO es bastante completo y rapido para el momento de detectar objetos, también es bastante facil de instalar y de aprender a comparacion de otras visiones por computadora. Es poderosa y efectiva para la detección de objetos en imágenes y videos, pero la selección y la implementación efectiva dependen de las necesidades y requisitos específicos del proyecto. Su capacidad para detectar múltiples objetos con precisión y rapidez lo convierte en una opción atractiva para aplicaciones que requieren análisis de imágenes en tiempo real y detección de objetos con alta precisión, sin embargo, su alto consumo computacional puede ser un desafío significativo en ciertos contextos. Esto puede limitar su aplicabilidad en entornos con recursos limitados, tales como dispositivos embebidos, sistemas de bajo rendimiento o aplicaciones que requieren un procesamiento en tiempo real con hardware menos potente.
