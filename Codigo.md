@@ -36,3 +36,6 @@ Con este codigo logre reconocer un objeto(persona) con la camara de una computad
 `
 
 [codigo de ejemplo 3](https://github.com/LautaroMolinagthb/yolophyton/blob/main/preuba.py)
+Con este codigo se puede usar la camara de nuestra laptop para relizar la deteccion de los objetos, usa las librerias de opencv y numpy<br>
+pip install opencv-python<br>
+pip install numpy<br>
