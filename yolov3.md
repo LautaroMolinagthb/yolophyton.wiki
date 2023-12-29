@@ -29,5 +29,20 @@ YOLO utiliza únicamente capas convolucionales. Esto lo convierte en una Fully C
 ### Fully Convolutional Network 
 una Fully Convolutional Network es un tipo de red neuronal convencional que no tienen capas totalmente conectadas  y son capaces de generar mapas de activacion de la misma resolucion que la entrada.
 # Instalacion
-Yolov3 usa tres archivos para su funcionamiento, los cuales son: 
--yolo.cfg : Este archivo
+Yolov3 usa tres archivos para su funcionamiento, los cuales son:  <br>
+-yolo.cfg : Este archivo es el archivo de configuración del modelo YOLO. Contiene la arquitectura de la red neuronal.<br>
+-yolo.weights : Este archivo es el que contiene el modelo pre-entrenado de yolo.<br>
+-coco.names : Es un archivo el cual es una lista de todas las clases que puede detectar, estas son 80.
+Todas estos archivos se pueden encontrar en la pagina oficial del creador.
+# Errores que se me presentaron en mi aprendizaje.<br>
+-Al momento de probar mi codigo captaba bien los objetos pero el unico problema es que hacia muchas cuadriculas para un solo objeto. Me puse a buscar soluciones y enconntre una en un repositorio que se llama "supresión de no máximos para eliminar detecciones redundantes" y lo agregue al codigo.
+`indices = cv2.dnn.NMSBoxes(boxes, confidences, conf_threshold, nms_threshold)
+
+    if len(indices) > 0:
+        for i in indices.flatten():
+            box = boxes[i]
+            x, y, w, h = box
+            label = f"{classes[class_ids[i]]}: {confidences[i]:.2f}"
+            color = (0, 255, 0)
+            cv2.rectangle(frame, (x, y), (x + w, y + h), color, 2)
+            cv2.putText(frame, label, (x, y - 5), cv2.FONT_HERSHEY_SIMPLEX, 0.5, color, 2)`
