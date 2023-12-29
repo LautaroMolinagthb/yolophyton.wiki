@@ -54,3 +54,7 @@ YOLO es recomendado para varios desafíos y aplicaciones que requieren detecció
 -Robótica y automatización<br>
 Detección de objetos en deportes<br>
 En mi caso elegi yolo ya que yo estoy preparadome para una competencia llamada Robosport y YOLO es eficiente al momento de detectar muchos objetos a la vez y es bastante rapida, lo unico malo es el consumo computacional de yolo.
+A continuacion les paso links de repositorios donde tambien usan camaras y vision por computadora, los cuales les pueden servir segun las nesecidades de sus desafios.<br>
+[Huskylens](https://github.com/IITADiegoCABJ/HuskyLens-Spike)<br>
+[openCV](https://github.com/jose-creator/Documentation)<br>
+[openMV](https://github.com/luccaalentino2/IITA_lucca)<br>
