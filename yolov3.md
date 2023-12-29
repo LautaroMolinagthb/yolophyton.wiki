@@ -8,10 +8,6 @@ YOLO (Yo Only Look Once) es un enfoque de vanguardia en detección de objetos en
 4. **Detección de Escala Múltiple: YOLOv3 utiliza tres escalas de detección diferentes en lugar de una única escala, lo que mejora la detección de objetos de diferentes tamaños.
 5. **Backbone Network: YOLOv3 utiliza una red de convolución más grande como su "backbone" (Darknet-53) para extraer características de las imágenes de entrada.
 6. **Uso de Anclajes: La técnica de anclajes se utiliza para mejorar la precisión de la detección al considerar diferentes tamaños y relaciones de aspecto de objetos.
-# Camaras con las que se puede usar YOLO:
-Raspberry Pi Camera
-Pixy CMUcam5
-open
 7. **Postprocesamiento: La supresión de no máximos se utiliza para eliminar detecciones duplicadas y mantener solo las detecciones más confiables.
 # Rendimiento y Uso:
 YOLOv3 es ampliamente utilizado en aplicaciones de visión por computadora y ha demostrado un excelente rendimiento en tareas de detección de objetos. Algunos de los casos de uso comunes incluyen:
@@ -62,3 +58,8 @@ A continuacion les paso links de repositorios donde tambien usan camaras y visio
 [Huskylens](https://github.com/IITADiegoCABJ/HuskyLens-Spike)<br>
 [openCV](https://github.com/jose-creator/Documentation)<br>
 [openMV](https://github.com/luccaalentino2/IITA_lucca)<br>
+# Camaras con las que se puede usar YOLO:<br>
+Pixy CMUcam5<br>
+rasperry pi camera<br>
+OpenMV Cam<br>
+Cámaras USB compatibles<br>
