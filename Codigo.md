@@ -35,4 +35,4 @@ con este código logre usar la cámara de mi laptop y mostrarla en pantalla.
 Con este codigo logre reconocer un objeto(persona) con la camara de una computadora, en la mia no me dejaba ya que no tenia los requisitos necesarios 
 `
 
-[codigo de ejemplo 3](github.com/LautaroMolinagthb/yolophyton/blob/main/preuba.py)
+[codigo de ejemplo 3](https://github.com/LautaroMolinagthb/yolophyton/blob/main/preuba.py)
