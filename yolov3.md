@@ -64,3 +64,5 @@ A continuacion les paso links de repositorios donde tambien usan camaras y visio
 * OpenMV Cam<br>
 * Cámaras USB compatibles<br>
 Se puede usar cualquier camara con YOLO siempre y cuando tenga buena calidad para que sea posible la detecccion de los objetos.
+# Conclusion
+Para mi YOLO es bastante completo y rapido para el momento de detectar objetos, pero lo que no me gusto es el tema del consumo de los recursos computacionales ya que es muy pesado y al momento de ejecutar el codigo mi webcam se lagueaba e iba muy lento. También es bastante facil de instalar y de aprender a comparacion de otras visiones por computadora.
