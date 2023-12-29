@@ -49,9 +49,9 @@ Todas estos archivos se pueden encontrar en la pagina oficial del creador.
 # Comparacion con otras camaras o sistemas de vision en computadora
 No hay una cámara o sistema de visión por computadora que sea "mejor" en todos los aspectos. La elección depende de las necesidades específicas del proyecto, las capacidades requeridas, la facilidad de integración, la complejidad del desarrollo y otros factores relevantes para la aplicación prevista. Se recomienda evaluar cada opción según los requisitos y objetivos particulares de tu proyecto antes de determinar cuál es la más adecuada en general.
 YOLO es recomendado para varios desafíos y aplicaciones que requieren detección de objetos en tiempo real y análisis de imágenes, por ejemplo:<br>
--Detección de objetos en tiempo real<br>
--Vigilancia y seguridad<br>
--Robótica y automatización<br>
+* Detección de objetos en tiempo real<br>
+* Vigilancia y seguridad<br>
+* Robótica y automatización<br>
 Detección de objetos en deportes<br>
 En mi caso elegi yolo ya que yo estoy preparadome para una competencia llamada Robosport y YOLO es eficiente al momento de detectar muchos objetos a la vez y es bastante rapida, lo unico malo es el consumo computacional de yolo.
 A continuacion les paso links de repositorios donde tambien usan camaras y vision por computadora, los cuales les pueden servir segun las nesecidades de sus desafios.<br>
@@ -59,8 +59,8 @@ A continuacion les paso links de repositorios donde tambien usan camaras y visio
 [openCV](https://github.com/jose-creator/Documentation)<br>
 [openMV](https://github.com/luccaalentino2/IITA_lucca)<br>
 # Camaras con las que se puede usar YOLO:<br>
-Pixy CMUcam5<br>
-rasperry pi camera<br>
-OpenMV Cam<br>
-Cámaras USB compatibles<br>
+* Pixy CMUcam5<br>
+* rasperry pi camera<br>
+* OpenMV Cam<br>
+* Cámaras USB compatibles<br>
 Se puede usar cualquier camara con YOLO siempre y cuando tenga buena calidad para que sea posible la detecccion de los objetos.
